@@ -2,5 +2,5 @@
 
 ![ci](https://github.com/Ikromjon1998/docket/actions/workflows/ci.yml/badge.svg)
 
-Open-source Case AI: ask questions about your documents, get answers with citations.
-Point it at a folder, a Google Drive or a SharePoint site. Test it like software. Plug it into Claude Code through MCP.
+Open-source document Q&A: ask questions about your files, get answers with verified citations — and an eval suite in CI that fails when answers get worse.
+Architecture and decisions → [docs/architecture.md](docs/architecture.md)
