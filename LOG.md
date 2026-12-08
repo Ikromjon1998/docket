@@ -1,0 +1,1 @@
+2026-12-08 · Docket 2a/5 · chunker: chunk_text + 3 tests green, CI green (391ab0f), README pitch · learned: stride = size − overlap, while True needs a break, ruff unsafe fixes, run the CI line before push · next: ingest PDF/MD (2b), then 3a pgvector

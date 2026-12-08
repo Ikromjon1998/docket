@@ -1,7 +1,7 @@
 [project]
 name = "docket"
 version = "0.1.0"
-description = "Open-source Case AI: ask questions about your documents, get answers with citations."
+description = "Open-source document Q&A: ask questions about your files, get answers with verified citations."
 readme = "README.md"
 authors = [
     { name = "Ikromjon Ochilov", email = "ikromjon98.98@icloud.com" }
