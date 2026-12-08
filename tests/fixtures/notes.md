@@ -1,0 +1,32 @@
+# Docket notes
+
+- Note 1: every chunk keeps its file and its page.
+- Note 2: every chunk keeps its file and its page.
+- Note 3: every chunk keeps its file and its page.
+- Note 4: every chunk keeps its file and its page.
+- Note 5: every chunk keeps its file and its page.
+- Note 6: every chunk keeps its file and its page.
+- Note 7: every chunk keeps its file and its page.
+- Note 8: every chunk keeps its file and its page.
+- Note 9: every chunk keeps its file and its page.
+- Note 10: every chunk keeps its file and its page.
+- Note 11: every chunk keeps its file and its page.
+- Note 12: every chunk keeps its file and its page.
+- Note 13: every chunk keeps its file and its page.
+- Note 14: every chunk keeps its file and its page.
+- Note 15: every chunk keeps its file and its page.
+- Note 16: every chunk keeps its file and its page.
+- Note 17: every chunk keeps its file and its page.
+- Note 18: every chunk keeps its file and its page.
+- Note 19: every chunk keeps its file and its page.
+- Note 20: every chunk keeps its file and its page.
+- Note 21: every chunk keeps its file and its page.
+- Note 22: every chunk keeps its file and its page.
+- Note 23: every chunk keeps its file and its page.
+- Note 24: every chunk keeps its file and its page.
+- Note 25: every chunk keeps its file and its page.
+- Note 26: every chunk keeps its file and its page.
+- Note 27: every chunk keeps its file and its page.
+- Note 28: every chunk keeps its file and its page.
+- Note 29: every chunk keeps its file and its page.
+- Note 30: every chunk keeps its file and its page.
