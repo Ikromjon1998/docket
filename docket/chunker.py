@@ -7,7 +7,8 @@ def chunk_text(text: str, size: int = 800, overlap: int = 200) -> list[str]:
     Start at 0, move by `size - overlap`, stop at the chunk whose end reaches
     len(text). "" → []. overlap >= size → ValueError.
     """
-    if overlap >= size: raise ValueError("Overlap must be smaller than size.")
+    if overlap >= size:
+        raise ValueError("Overlap must be smaller than size.")
     if len(text) == 0:
         return []
 
