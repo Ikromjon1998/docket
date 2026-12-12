@@ -16,7 +16,7 @@ def main(argv: list[str] | None = None) -> None:
     if args.command == "ingest":
         chunks = ingest_folder(args.folder)
         chunk_set = sorted({chunk.file.name for chunk in chunks})
-        print(f"{len(chunk_set)} files -> 6 chunks")
+        print(f"{len(chunk_set)} files -> {len(chunks)} chunks")
 
 
 if __name__ == "__main__":
